@@ -1,0 +1,30 @@
+{
+  "name": "opencode-linux-kde-timed-notifications",
+  "version": "1.0.0",
+  "description": "Timed OpenCode desktop notifications for Linux KDE Plasma",
+  "type": "module",
+  "exports": {
+    "./tui": "./tui.js"
+  },
+  "files": [
+    "tui.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "opencode": ">=1.18.18"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "linux",
+    "kde",
+    "plasma",
+    "notifications"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Melivo/opencode-linux-kde-timed-notifications.git"
+  },
+  "license": "MIT"
+}
